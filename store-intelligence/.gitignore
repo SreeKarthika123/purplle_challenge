@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/videos/
+data/raw/
+data/*.db
+*.mp4
+*.mov
+*.avi
+*.csv
+*.xlsx
